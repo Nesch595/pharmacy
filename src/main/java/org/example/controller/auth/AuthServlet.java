@@ -7,8 +7,8 @@ import org.example.service.IAuthService;
 import org.example.service.IMedicineService;
 import org.example.factory.ConcreteServiceFactory;
 
-import javax.servlet.annotation.WebServlet;
-import javax.servlet.http.*;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.*;
 import java.io.IOException;
 
 @WebServlet("/api/auth/*")

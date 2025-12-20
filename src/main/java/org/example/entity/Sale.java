@@ -1,35 +1,16 @@
 package org.example.entity;
 
+import lombok.Getter;
+import lombok.Setter;
+
 import java.time.LocalDateTime;
 
-public class Sale extends Entity{
+@Setter
+@Getter
+public class Sale extends Entityy {
     private Long pharmacistId;
     private Long clientId;
     private LocalDateTime saleDate;
-
-    public Long getPharmacistId() {
-        return pharmacistId;
-    }
-
-    public Long getClientId() {
-        return clientId;
-    }
-
-    public LocalDateTime getSaleDate() {
-        return saleDate;
-    }
-
-    public void setPharmacistId(Long pharmacistId) {
-        this.pharmacistId = pharmacistId;
-    }
-
-    public void setClientId(Long clientId) {
-        this.clientId = clientId;
-    }
-
-    public void setSaleDate(LocalDateTime saleDate) {
-        this.saleDate = saleDate;
-    }
 
     @Override
     public String toString() {

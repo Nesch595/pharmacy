@@ -1,24 +1,13 @@
 package org.example.entity;
 
-public class Pharmacy extends Entity{
+import lombok.Getter;
+import lombok.Setter;
+
+@Setter
+@Getter
+public class Pharmacy extends Entityy {
     private String name;
     private String address;
-
-    public String getName() {
-        return name;
-    }
-
-    public String getAddress() {
-        return address;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    public void setAddress(String address) {
-        this.address = address;
-    }
 
     @Override
     public String toString() {

@@ -38,3 +38,5 @@ build/
 
 .smarttomcat/
 .smarttomcat
+
+application.properties

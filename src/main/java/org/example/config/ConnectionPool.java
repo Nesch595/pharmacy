@@ -9,7 +9,7 @@ public class ConnectionPool {
     private static ConnectionPool instance;
     private final BlockingQueue<Connection> freeConnections;
 
-    private final String url = "jdbc:postgresql://localhost:5432/pharmacy";
+    private final String url = "jdbc:postgresql://localhost:5432/Pharmacies";
     private final String user = "postgres";
     private final String pass = "247968";
 
